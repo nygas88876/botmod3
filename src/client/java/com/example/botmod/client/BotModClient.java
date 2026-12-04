@@ -14,7 +14,6 @@ public class BotModClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
-        // Domyślnie klawisz B, zmiana w Opcje -> Sterowanie
         openKey = KeyBindingHelper.registerKeyBinding(new KeyBinding(
                 "key.botmod.open",
                 InputUtil.Type.KEYSYM,
